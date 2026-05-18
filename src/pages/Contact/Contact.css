@@ -1,0 +1,128 @@
+/* Center the form container on the page layout */
+.contact-page {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.contact-page h2 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Glassmorphic card styling with balanced, aligned padding */
+.contact-validation-form {
+    background: var(--card-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border-color);
+    padding: 40px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    box-shadow: var(--shadow-lg);
+    width: 100%;
+    box-sizing: border-box;
+    /* Prevents padding from breaking alignment */
+}
+
+/* Ensure labels and structural inputs align perfectly on the left boundary */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* Aligns label text perfectly to the left */
+    gap: 8px;
+    width: 100%;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+    text-align: left;
+}
+
+/* Force equal dimensions and horizontal alignment rules across all standard elements */
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-gradient);
+    color: var(--text-color);
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.15);
+}
+
+.input-group textarea {
+    height: 140px;
+    resize: none;
+    /* Prevents user manipulation from breaking form alignment boundaries */
+}
+
+/* Perfectly match button width to inputs with clean inner layout constraints */
+.submit-action-btn {
+    width: 100%;
+    padding: 16px;
+    background: var(--accent-gradient);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: var(--shadow-sm);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.submit-action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 25px -5px rgba(99, 102, 241, 0.4);
+}
+
+/* Success alert alignment layout standard matching */
+.status-success {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.1) 100%);
+    color: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    padding: 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-align: center;
+    backdrop-filter: var(--glass-blur);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Responsive alignment padding drop constraints for mobile viewports */
+@media (max-width: 480px) {
+    .contact-validation-form {
+        padding: 24px;
+        gap: 18px;
+    }
+
+    .contact-page h2 {
+        font-size: 2.2rem;
+    }
+}
